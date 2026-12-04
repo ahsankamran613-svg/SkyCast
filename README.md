@@ -5,6 +5,9 @@
 **An AI-powered weather & air quality forecasting system for Lahore, Pakistan**  
 *Tracks live conditions, forecasts the next 24 hours, explains why predictions change, and writes tailored health & safety alerts automatically.*
 
+**Live Dashboard:** [https://sky-cast-seven-delta.vercel.app](https://sky-cast-seven-delta.vercel.app)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-sky--cast--seven--delta.vercel.app-10B981?logo=vercel&logoColor=white)](https://sky-cast-seven-delta.vercel.app)
 [![CI](https://github.com/ahsankamran613-svg/SkyCast/actions/workflows/ci.yml/badge.svg)](https://github.com/ahsankamran613-svg/SkyCast/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
@@ -286,8 +289,7 @@ docker compose config -q
 
 ---
 
-## 📚 Documentation
+## 📚 Documentation & License
 
 - **[Technical Report (`docs/FINAL_REPORT.md`)](docs/FINAL_REPORT.md)** — Complete system write-up (also displayed inside the dashboard's **Technical report** tab).
-- **[Implementation Plan (`implementation_plan.md`)](implementation_plan.md)** — Full 7-component architecture blueprint.
-- **[Frontend Design Spec (`skycast-frontend-design.md`)](skycast-frontend-design.md)** — Sky Slate visual design system, typography, accessibility, and tab specs.
+- **License:** MIT — see [`LICENSE`](LICENSE).
